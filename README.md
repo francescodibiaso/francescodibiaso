@@ -46,3 +46,4 @@ I’m particularly interested in how AI can be designed, governed, and integrate
 - [Website](https://www.dibiaso.info)
 - [LinkedIn](https://www.linkedin.com/in/francescodibiaso)
 - [Press review](https://www.dibiaso.info/pressreview.html)
+- [Google Knowledge Panel](https://share.google/wVwgUP3KRBmW7koZb)
